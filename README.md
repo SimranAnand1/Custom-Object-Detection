@@ -122,9 +122,3 @@ object_detection_project/
 - 🌐 Deploy with Flask or Streamlit for live inference
 
 ---
-
-## 👤 Author
-
-**Made by VP**  
-
----
