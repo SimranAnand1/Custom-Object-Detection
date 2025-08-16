@@ -8,7 +8,7 @@ from PIL import Image
 app = FastAPI()
 
 # Load the YOLOv8 model
-model = YOLO("yolov8n.pt")  # or use 'yolo11n.pt' if that's the preferred one
+model = YOLO("yolo11n.pt")  # or use 'yolo11n.pt' if that's the preferred one
 
 @app.post("/detect object/")
 async def predict(file: UploadFile = File(...)):

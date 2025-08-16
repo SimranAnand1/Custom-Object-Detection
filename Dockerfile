@@ -7,12 +7,6 @@ WORKDIR /app
 # Copy all files
 COPY . .
 
-# Install system dependencies
-RUN apt-get update && apt-get install -y \
-    git \
-    libgl1-mesa-glx \
-    && rm -rf /var/lib/apt/lists/*
-
 # Install Python dependencies
 RUN pip install --upgrade pip
 RUN pip install -r requirements.txt

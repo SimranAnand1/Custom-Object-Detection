@@ -4,3 +4,5 @@ uvicorn
 streamlit
 Pillow
 python-multipart
+label-studio
+numpy

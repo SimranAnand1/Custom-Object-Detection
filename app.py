@@ -3,9 +3,9 @@ from ultralytics import YOLO
 from PIL import Image
 import os
 
-st.title("Number Plate Detection with YOLOv8")
+st.title("Custom Object Detection with YOLOv8")
 
-model = YOLO("yolov8n.pt")  # or 'yolo11n.pt'
+model = YOLO("yolo11n.pt")  # or 'yolo11n.pt'
 
 uploaded_file = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
 
